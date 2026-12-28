@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/Nara3544/devhub/main/oauth-client-metadata.json",
+  "client_name": "Muse",
+  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "wallet:read wallet:sign"
+}
